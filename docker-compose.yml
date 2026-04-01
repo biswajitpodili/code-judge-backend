@@ -1,0 +1,11 @@
+services:
+  express-app:
+    build: .
+    image: contest-backend-image:latest
+    container_name: contest_backend_container
+    volumes:
+      - .:/app
+    ports:
+      - "8080:8080"
+    working_dir: /app
+    command: bash -c "npm install && npm run dev"

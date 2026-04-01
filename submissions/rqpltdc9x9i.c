@@ -1,0 +1,10 @@
+int rcb_vs_csk(int X, int Y){
+  return X - Y >= 18;
+}
+#include <stdio.h>
+
+int main() {
+    int n[2] = {2, 3};
+    printf("%d", rcb_vs_csk(n[0], n[1]));
+    return 0;
+}

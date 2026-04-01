@@ -1,0 +1,11 @@
+customAssert(laptopReccomendation([1, 2, 2, 3, 3, 3], 6) === 3);
+customAssert(laptopReccomendation([4, 4, 4, 5, 5, 5], 6) === -1);
+customAssert(laptopReccomendation([6, 7, 8, 9, 10], 5) === -1);
+customAssert(laptopReccomendation([3, 3, 3, 3], 4) === 3);
+customAssert(laptopReccomendation([1, 2, 3, 4, 5], 5) === -1);
+customAssert(laptopReccomendation([5, 5, 5, 5, 5], 5) === 5);
+customAssert(laptopReccomendation([3], 1) === 3);
+customAssert(laptopReccomendation([], 0) === -1);
+customAssert(laptopReccomendation([1, 1, 2, 2, 3, 3], 6) === -1);
+customAssert(laptopReccomendation([1,2,3,4,5,6,7,8,9,10], 10) === -1);
+customAssert(laptopReccomendation([9, 9, 9, 10, 10, 10, 10], 7) === 10);

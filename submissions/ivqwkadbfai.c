@@ -1,0 +1,15 @@
+#include <assert.h>
+
+int sumOfN(int);
+int testSumOfN(int n) { return n * (n+1) / 2; }
+
+int main() {
+    assert(sumOfN(1) == 1);
+    assert(sumOfN(2) == 3);
+    assert(sumOfN(3) == 6);
+    assert(sumOfN(4) == 10);
+    assert(sumOfN(5) == 15);
+}
+int sumOfN(int n){
+  return n*(n+1)
+}

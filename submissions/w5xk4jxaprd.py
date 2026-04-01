@@ -1,0 +1,20 @@
+def one_more(X):
+    return X > 24
+
+import sys
+
+def custom_assert(expr: bool):
+    if not expr:
+        print("Wrong Answer", file=sys.stderr)
+        sys.exit(1)
+def test_one_more(n):
+    return n > 24
+
+import random
+
+custom_assert(one_more(20) == test_one_more(20))
+custom_assert(one_more(30) == test_one_more(30))
+
+for _ in range(10):
+    random_num = random.randint(0, 49)
+    custom_assert(one_more(random_num) == test_one_more(random_num))
